@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="600" viewBox="0 0 180 600" fill="none">
+  <defs><path id="wave" d="M180 0 C180 125 0 175 0 300 S-180 475 -180 600"/></defs>
+  <g stroke="#a2c9ba" stroke-opacity=".23" stroke-width="1.6">
+    <use href="#wave"/><use href="#wave" x="180"/><use href="#wave" x="-180"/>
+  </g>
+</svg>
