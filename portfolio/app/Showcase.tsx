@@ -1,4 +1,5 @@
 "use client";
+import AstronautReveal from "./AstronautReveal";
 import { lightBackground, dimBackground } from "./pointerBackground";
 
 import { useEffect, useRef, useState } from "react";
@@ -37,7 +38,7 @@ export default function Showcase() {
   const slide = slides[active];
   return <div ref={track} className="showcase-track"><section ref={panel} onPointerMove={lightBackground} onPointerLeave={dimBackground} className="hero showcase-panel pointer-background" aria-label="Portfolio introduction and career interests">
     <div className="slashes" aria-hidden="true"/>
-    <div className="portrait">{slides.map((s,i)=><img key={s.image} src={s.image} alt={s.alt} aria-hidden={i!==active} className={i===active?"showcase-visible":""}/>)}</div>
+    <div className="portrait">{slides.map((s,i)=><img key={s.image} src={s.image} alt={s.alt} aria-hidden={i!==active} className={i===active?"showcase-visible":""}/>)}{active===0 && <AstronautReveal/>}</div>
     <div className="hero-title"><p className="label">{slide.role}</p>
       <h1 id="name" className={active ? "sr-only" : undefined}><span>Albert</span><span>Nicholas</span><span>Chandra</span></h1>
       {active>0 && <div key={slide.title} className="showcase-copy"><h2>{slide.title}</h2><p>{slide.body}</p></div>}
