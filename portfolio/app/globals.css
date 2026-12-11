@@ -94,3 +94,4 @@ h1,h2,h3{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:900;text
   .showcase-panel .astronaut-reveal[data-open] .liquid-astronaut{opacity:1}
 }
 .showcase-panel .portrait::after{pointer-events:none}
+.showcase-panel .portrait img.helmet-wireframe{opacity:1;pointer-events:none}

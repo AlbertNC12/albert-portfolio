@@ -20,8 +20,8 @@ export default function AstronautReveal() {
     layer.dataset.open = "true";
   }
 
-  return <div className="astronaut-reveal" aria-hidden="true" onPointerMove={move}
+  return <><img src="/helmet-wireframe.svg" alt="" aria-hidden="true" className="helmet-wireframe"/><div className="astronaut-reveal" aria-hidden="true" onPointerMove={move}
     onPointerLeave={event => {delete event.currentTarget.dataset.open; previous.current = null;}}>
     <img src="/astronaut.webp" alt="" className="liquid-astronaut"/>
-  </div>;
+  </div></>;
 }
