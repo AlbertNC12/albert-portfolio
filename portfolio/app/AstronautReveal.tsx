@@ -22,7 +22,6 @@ export default function AstronautReveal() {
 
   return <div className="astronaut-reveal" aria-hidden="true" onPointerMove={move}
     onPointerLeave={event => {delete event.currentTarget.dataset.open; previous.current = null;}}>
-    <img src="/astronaut.webp" alt="" className="astronaut-cover"/>
-    <img src="/albert-headshot-wavy.webp" alt="" className="liquid-face"/>
+    <img src="/astronaut.webp" alt="" className="liquid-astronaut"/>
   </div>;
 }

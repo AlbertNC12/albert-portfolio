@@ -90,8 +90,7 @@ h1,h2,h3{font-family:Impact,'Arial Narrow',Arial,sans-serif;font-weight:900;text
 .astronaut-reveal{display:none}
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
   .astronaut-reveal{display:block;position:absolute;inset:0;--reveal-x:50%;--reveal-y:38%;--tail-x:50%;--tail-y:38%}
-  .showcase-panel .portrait .astronaut-cover{opacity:1}
-  .showcase-panel .portrait .liquid-face{pointer-events:none;mask-image:radial-gradient(ellipse clamp(92px,11vw,190px) clamp(80px,10vw,162px) at var(--reveal-x) var(--reveal-y),black 77%,transparent 100%),radial-gradient(ellipse clamp(76px,10vw,164px) clamp(92px,11vw,180px) at var(--tail-x) var(--tail-y),black 72%,transparent 100%);transition:opacity .24s}
-  .showcase-panel .astronaut-reveal[data-open] .liquid-face{opacity:1}
+  .showcase-panel .portrait .liquid-astronaut{pointer-events:none;mask-image:radial-gradient(ellipse clamp(92px,11vw,190px) clamp(80px,10vw,162px) at var(--reveal-x) var(--reveal-y),black 77%,transparent 100%),radial-gradient(ellipse clamp(76px,10vw,164px) clamp(92px,11vw,180px) at var(--tail-x) var(--tail-y),black 72%,transparent 100%);transition:opacity .24s}
+  .showcase-panel .astronaut-reveal[data-open] .liquid-astronaut{opacity:1}
 }
 .showcase-panel .portrait::after{pointer-events:none}
